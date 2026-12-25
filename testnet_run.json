@@ -1,0 +1,97 @@
+{
+  "network": "stellar-testnet",
+  "escrow": "GCW6ZLE2W336QNH7F2NP4JA2SCFM5S5DDWXYC65YWOISVQWQICYYQ6YA",
+  "members": {
+    "Ani": "GDXEZ7XXWKIBBFN2O5GWN4DH5XGWOBI4ZUISJHMXJIODF2RCTQQ225Y4",
+    "Budi": "GCAVV4BJSFTXD44LSRAVA24VFYPLCRZZHV2UGHBOPC7HDNXDAW2VHQMM",
+    "Citra": "GDU3R3ZXKFA3OCBYL3OT7HBRPVXXYNNUGKET3QML4DD5PEK6RLZOGVJB"
+  },
+  "contribution_xlm": 5,
+  "pot_xlm": 15,
+  "transactions": [
+    {
+      "type": "contribution",
+      "round": 1,
+      "from": "Ani",
+      "amount_xlm": 5,
+      "tx_hash": "cfa729bcab53280ee52014972d674f5957adb6ac8013b49eafb3d7a9084cd4c9"
+    },
+    {
+      "type": "contribution",
+      "round": 1,
+      "from": "Budi",
+      "amount_xlm": 5,
+      "tx_hash": "a491db95da40e2757582fc2e532fdc3d7879e14af7cbc7d8962b5cd8f339b146"
+    },
+    {
+      "type": "contribution",
+      "round": 1,
+      "from": "Citra",
+      "amount_xlm": 5,
+      "tx_hash": "24162f7844eb2a6a874fd6af00a618d059ab4688ce21018631af90b41137d7fe"
+    },
+    {
+      "type": "payout",
+      "round": 1,
+      "to": "Ani",
+      "amount_xlm": 15,
+      "tx_hash": "3775031002324cdeae67f7b42fa38a81878cfe9c97e7732f459c53e6da9085a1"
+    },
+    {
+      "type": "contribution",
+      "round": 2,
+      "from": "Ani",
+      "amount_xlm": 5,
+      "tx_hash": "1d21fe71c5ea730722785b64e728a8070cd07c3a0bdef50453e6c8a81ca51ce9"
+    },
+    {
+      "type": "contribution",
+      "round": 2,
+      "from": "Budi",
+      "amount_xlm": 5,
+      "tx_hash": "2093181cb4d43246c2f5c35a084f884b6ea3085af7a7c211af8d7c26b475902c"
+    },
+    {
+      "type": "contribution",
+      "round": 2,
+      "from": "Citra",
+      "amount_xlm": 5,
+      "tx_hash": "fcf6f8b566f51ca3914609052f76d27b4b840a9ec977f1690adb6eb126677256"
+    },
+    {
+      "type": "payout",
+      "round": 2,
+      "to": "Budi",
+      "amount_xlm": 15,
+      "tx_hash": "7addbe43451ec815122d9703285e93cf6720cfdc9568d6325423520ee8bd6e32"
+    },
+    {
+      "type": "contribution",
+      "round": 3,
+      "from": "Ani",
+      "amount_xlm": 5,
+      "tx_hash": "bb68ea105b7bd4fcbe1e203cb55bd3210cc1953e47ccfc631bbae0e7789d77fa"
+    },
+    {
+      "type": "contribution",
+      "round": 3,
+      "from": "Budi",
+      "amount_xlm": 5,
+      "tx_hash": "59c3d029e67f53ddbf2eaa62fee177b0c3b32a2ef98f0e387340f2e8fbf28943"
+    },
+    {
+      "type": "contribution",
+      "round": 3,
+      "from": "Citra",
+      "amount_xlm": 5,
+      "tx_hash": "cf7606bbd965f8a3826cc5ed117b792037956ab6e8a19ff7885c2570d9af5352"
+    },
+    {
+      "type": "payout",
+      "round": 3,
+      "to": "Citra",
+      "amount_xlm": 15,
+      "tx_hash": "ac4310a5894a9db2e9affa697b2b1d8c371e1372350b80de943e919afe714b54"
+    }
+  ]
+}
